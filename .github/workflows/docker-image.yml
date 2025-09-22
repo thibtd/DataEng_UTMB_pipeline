@@ -4,16 +4,7 @@ on:
   workflow_run: 
     workflows:
       - Make test
-  push:
-    branches:
-      - main
-    paths:
-      # Only build a new image if the core application files change
-      - 'dags/**'
-      - 'plugins/**'
-      - 'Dockerfile'
-      - 'docker-compose.yml'
-      - 'requirements.txt'
+      
   workflow_dispatch:
 
 jobs:
